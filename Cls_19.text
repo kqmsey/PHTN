@@ -1,0 +1,53 @@
+10/10/2025
+
+Module are classified into three
+1. build in
+2. external 
+3. user defined
+
+JSON (JS OBJECT NOTATION) 
+
+converting python object to json (json.load)
+converting json to python
+
+import json 
+json is a JS object notation used to store and exchange data between System.
+
+a dict in python its equivalent in JS is called object
+a list  in python its equivalent in JS is called array 
+an int in python its equivalent in JS is called number
+a float in python its equivalent in JS is called number
+a true in python its equivalent in JS is called true
+a false in python its equivalent in JS is called false
+
+PIP Means: Python Package Installer 
+To see the list of all Packages the syntax is :
+pip list 
+
+23/10/2025
+
+1. Files Handling.
+- Open Function: when opening a file it is very important to specify the function. this is opened in different mode 
+a. Read (r)
+b. create (x)
+c. write (w)
+d. add content (a)
+e. delete here we use the operating system model 
+
+syntax :
+open("file path", "mode")
+
+You can user data and store it 
+
+2. Errors Handling
+
+24/10/2025
+
+Class Exercise:
+Python program to accept users inputs and store in a json file
+1. create a function to collect users inputs
+    a. username, email address, password, home address, course of study and Registration number and school name
+2. Create a function to load json file
+3. create a function to add users data to the json
+
+use wild mode to make to continue running

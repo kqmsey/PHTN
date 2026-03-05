@@ -1,0 +1,52 @@
+3. Comparison Operators: we use this operator in comparing values between two operants
+
+a. Equal: which uses double equal sign (==). when using this the data type most be thesame. it also check the
+values of operants to be thesame. if they are thesame it returns true and if they are not it returns fasle,
+
+b. Greaterthan operator (>): this checks if the value of left operants is higher than the value of right.
+
+c. Lessthan Operators (<) : this checks if the value of left operants is lower than the right operants. 
+
+d. Greaterthan or Equal Operators (>=): this checks to see if the value of left operants is higher or thesame
+as that of right operants, then it returns true otherwise it returns false. 
+
+e. Lessthan or Equal Operators (<=): this checks to see if the value of left operants is lower or thesame
+as that of right operants, then it returns true otherwise it returns false. 
+
+(<),(>),(<=),(<=) you only use these Operators in int, float and complex 
+
+{} dictionary and set data type uses this symbol. the dff is that dict uses key and value while set does not need it.
+
+f. Not Equal Operator (!=) : 
+
+treaming a string: syntax = string.strip()
+
+4. Logical Operators: we use these Operators in logical computation. they are used to compare two statements.
+
+a. Logical AND : which uses this keyword (and). this returns TRUE when both statements are true. 
+
+b. Logical OR : which uses this keyword (OR). this evaluates two statements and returns TRUE if at least one of the 
+the statements is true, otherwise it returns FALSE 
+
+c. Logical NOT: which uses this keyword (NOT). This returns the inverse (opposite) of input. 
+
+5. Identity Operators: this is used to check if two object are belonging to thesame object. it has two types:
+
+a. is Operator.    b. is not Operator.
+
+6. Membership Operators: This Operators are used to check if a sequence or item belong to a variable. it has two types:
+
+a. in operator: we use this to check if an item belong to a variable    
+
+b. not in operator: we use this to check if an item does not belong to a variable. if it does not belong then it returns TRUE
+but if it belongs then it returns FALSE. 
+
+7. Bitwise Operators: we use this Operators when we are performing Binary computation. 
+
+a. Bitwise AND Operator: it uses this sign (&) this is used when comparing two Binary digits and return TRUE(1)  
+if both bits are true 
+
+b. Bitwise OR Operator: it uses this sign (|) this compare both bits and returns TRUE(1) if at least one of the bits is TRUE(1) 
+
+Assingment
+study on Bitwise NOT Operator , Bitwise XOR .
